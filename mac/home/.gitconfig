@@ -1,0 +1,19 @@
+[user]
+	name = jungsnow
+	email = 60716670+jungsnow@users.noreply.github.com
+[credential]
+	helper = osxkeychain
+[core]
+	pager = delta
+[interactive]
+	diffFilter = delta --color-only
+[delta]
+	navigate = true
+[merge]
+	conflictstyle = zdiff3
+[credential "https://github.com"]
+	helper = 
+	helper = !/opt/homebrew/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/opt/homebrew/bin/gh auth git-credential

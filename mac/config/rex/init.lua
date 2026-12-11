@@ -1,0 +1,3 @@
+-- Rex configuration.
+-- Migrated from tmux (~/.tmux.conf), Ghostty and iTerm2: none of them bind a key
+-- that Rex can take over, so Rex's default key bindings stay as they are.

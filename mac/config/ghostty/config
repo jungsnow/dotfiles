@@ -1,0 +1,9 @@
+theme = TokyoNight Night
+
+background = #1a1b26
+background-opacity = 1.0
+background-blur = 30
+
+shell-integration-features = ssh-env,ssh-terminfo
+
+

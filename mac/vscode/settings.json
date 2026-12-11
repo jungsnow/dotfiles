@@ -1,0 +1,18 @@
+{
+    "workbench.colorTheme": "Tokyo Night",
+    "security.workspace.trust.untrustedFiles": "open",
+    "remote.SSH.defaultExtensions": [
+        "ms-python.python",
+        "ms-toolsai.jupyter-renderers",
+        "ms-toolsai.jupyter-keymap",
+        "ms-toolsai.jupyter"
+    ],
+    "claudeCode.preferredLocation": "panel",
+    "github.copilot.enable": {
+        "*": false,
+        "plaintext": false,
+        "markdown": false,
+        "scminput": false
+    },
+    "claudeCode.hideOnboarding": true
+}
